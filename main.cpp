@@ -4,16 +4,16 @@
 #include "mineBash.h"
 #include "PortaSerial.h"
 
-static spi_inst_t *const SPI_CARTAO = spi0;
-static constexpr uint8_t PINO_SPI_MISO_CARTAO = 16u;
-static constexpr uint8_t PINO_SPI_MOSI_CARTAO = 19u;
-static constexpr uint8_t PINO_SPI_SCK_CARTAO = 18u;
-static constexpr uint8_t PINO_SPI_CS_CARTAO = 17u;
+#define SPI_CARTAO spi0
+#define PINO_SPI_MISO_CARTAO 16u;
+#define PINO_SPI_MOSI_CARTAO 19u
+#define PINO_SPI_SCK_CARTAO 18u
+#define PINO_SPI_CS_CARTAO 17u
 
-static uart_inst_t * const INTERFACE_UART = uart1;
-static constexpr uint32_t TAXA_BPS_UART = 115200u;
-static constexpr uint8_t PINO_UART_TX = 8u;
-static constexpr uint8_t PINO_UART_RX = 9u;
+#define INTERFACE_UART uart1
+#define TAXA_BPS_UART 115200u
+#define PINO_UART_TX 8u
+#define PINO_UART_RX 9u
 
 int main()
 {
